@@ -1,0 +1,12 @@
+{
+  "name": "marfa-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny app used to test MARFA deploys",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
